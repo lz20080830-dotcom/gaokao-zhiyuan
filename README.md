@@ -2,7 +2,7 @@
 
 面向高考生与家长的**高就业确定性**志愿填报辅助工具，聚焦于各省订单班、定向培养、军士/警校、医学定向、国企定向等就业有保障的专业与院校。
 
-- **在线访问 (GitHub Pages)**: [https://lz20080830-dotcom.github.io/gaokao-zhiyuan/](https://lz20080830-dotcom.github.io/gaokao-zhiyuan/)
+- **在线访问 (GitHub Pages)**: [https://qiji.loc.cc/gaokao-zhiyuan/](https://qiji.loc.cc/gaokao-zhiyuan/)
 - **PWA 支持**: 支持离线缓存与添加到移动端主屏幕，体验媲美原生 App。
 
 ---
@@ -19,7 +19,7 @@
 
 ## 项目架构与技术栈
 
-本 Web 端为 **uni-app (Vue 3 + Vite)** 多页面架构打包产物，集成 PWA 离线能力：
+本仓库为 **uni-app (Vue 3 + Vite)** H5 构建产物发布仓（直接托管于 GitHub Pages），集成 PWA 离线能力：
 
 ```
 gaokao-web/
